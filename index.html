@@ -1,10 +1,324 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>My AI Website</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Tools Pro</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#050816;
+color:white;
+}
+
+header{
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#0b1023;
+border-bottom:1px solid #222;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#00ffd5;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#00ffd5;
+}
+
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:linear-gradient(135deg,#050816,#0f172a);
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+color:#00ffd5;
+}
+
+.hero p{
+font-size:22px;
+max-width:700px;
+margin-bottom:30px;
+}
+
+.btn{
+padding:15px 35px;
+background:#00ffd5;
+color:black;
+border:none;
+border-radius:10px;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+text-decoration:none;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.section{
+padding:80px 20px;
+text-align:center;
+}
+
+.section h2{
+font-size:40px;
+margin-bottom:50px;
+color:#00ffd5;
+}
+
+.tools{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+max-width:1200px;
+margin:auto;
+}
+
+.card{
+background:#111827;
+padding:30px;
+border-radius:20px;
+transition:0.3s;
+border:1px solid #1f2937;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00ffd5;
+}
+
+.card h3{
+margin-bottom:15px;
+font-size:24px;
+}
+
+.card p{
+color:#cbd5e1;
+}
+
+.ads{
+background:#0f172a;
+padding:60px 20px;
+text-align:center;
+}
+
+.ads h2{
+font-size:40px;
+margin-bottom:20px;
+color:#00ffd5;
+}
+
+.payment{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:30px;
+}
+
+.pay{
+background:#111827;
+padding:20px 40px;
+border-radius:15px;
+}
+
+footer{
+padding:30px;
+text-align:center;
+background:#0b1023;
+margin-top:50px;
+border-top:1px solid #222;
+}
+
+.socials a{
+margin:10px;
+display:inline-block;
+color:#00ffd5;
+text-decoration:none;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:40px;
+}
+
+.hero p{
+font-size:18px;
+}
+
+}
+</style>
 </head>
-<body style="background:black;color:white;text-align:center;padding-top:100px;">
-  <h1>🚀 My AI Tools Website</h1>
-  <p>Website successfully live on GitHub Pages.</p>
+
+<body>
+
+<header>
+<div class="logo">🚀 AI Tools Pro</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Tools</a>
+<a href="#">Pricing</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>All In One AI Tools Platform</h1>
+
+<p>
+AI Image Generator, Resume Maker, PDF Tools,
+QR Code Generator, Temp Mail, Background Remover,
+Affiliate Tools & More.
+</p>
+
+<a href="#" class="btn">Start Free</a>
+</section>
+
+<section class="section">
+<h2>🔥 Premium AI Tools</h2>
+
+<div class="tools">
+
+<div class="card">
+<h3>🎨 AI Image Generator</h3>
+<p>Create stunning AI images instantly.</p>
+</div>
+
+<div class="card">
+<h3>📄 PDF Tools</h3>
+<p>Edit, merge, compress and convert PDFs.</p>
+</div>
+
+<div class="card">
+<h3>📧 Temp Mail</h3>
+<p>Generate free temporary email instantly.</p>
+</div>
+
+<div class="card">
+<h3>📱 QR Code Generator</h3>
+<p>Create stylish QR codes for free.</p>
+</div>
+
+<div class="card">
+<h3>🖼 Background Remover</h3>
+<p>Remove image backgrounds using AI.</p>
+</div>
+
+<div class="card">
+<h3>📄 Resume Maker</h3>
+<p>Create professional resumes online.</p>
+</div>
+
+<div class="card">
+<h3>🤖 AI Chatbot</h3>
+<p>Smart AI assistant for users.</p>
+</div>
+
+<div class="card">
+<h3>💰 Affiliate Tools</h3>
+<p>Earn money using affiliate links & ads.</p>
+</div>
+
+</div>
+</section>
+
+<section class="ads">
+
+<h2>💸 Monetization System</h2>
+
+<p>
+Google AdSense + Affiliate Marketing + Premium Plans
+</p>
+
+<div class="payment">
+
+<div class="pay">JazzCash</div>
+<div class="pay">EasyPaisa</div>
+<div class="pay">PayPal</div>
+<div class="pay">Stripe</div>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>📈 Traffic Sources</h2>
+
+<div class="tools">
+
+<div class="card">
+<h3>📘 Facebook Traffic</h3>
+<p>Drive users using Facebook pages & ads.</p>
+</div>
+
+<div class="card">
+<h3>🎵 TikTok Viral</h3>
+<p>Get millions of views through TikTok.</p>
+</div>
+
+<div class="card">
+<h3>▶ YouTube Shorts</h3>
+<p>Promote your tools using short videos.</p>
+</div>
+
+<div class="card">
+<h3>📲 WhatsApp Sharing</h3>
+<p>Share tools directly with users.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>🚀 AI Tools Pro</h2>
+
+<p>Professional AI Tools Platform</p>
+
+<div class="socials">
+<a href="#">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">YouTube</a>
+</div>
+
+<p style="margin-top:20px;">
+© 2026 AI Tools Pro - All Rights Reserved
+</p>
+
+</footer>
+
 </body>
 </html>
